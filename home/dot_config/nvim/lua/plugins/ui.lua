@@ -125,4 +125,20 @@ return {
             "SmiteshP/nvim-navic"
         }
     },
+    { -- markdown renderer
+        "MeanderingProgrammer/render-markdown.nvim",
+        lazy = true,
+        opts = {
+            completions = {
+                lsp = {
+                    enabled = true,
+                }
+            }
+        },
+        event = { "BufRead" },
+        dependencies = {
+            -- "nvim-treesitter/nvim-treesitter",
+            "nvim-tree/nvim-web-devicons"
+        }
+    },
 }
