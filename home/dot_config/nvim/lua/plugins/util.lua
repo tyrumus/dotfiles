@@ -13,7 +13,7 @@ return {
         opts = require("config.fzf").opts,
         keys = require("config.fzf").keys,
         dependencies = {
-            "kyazdani42/nvim-web-devicons"
+            "nvim-tree/nvim-web-devicons"
         }
     },
     { -- todo comment highlighting

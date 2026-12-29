@@ -42,7 +42,7 @@ return {
         event = "VeryLazy",
         opts = require("config.lualine").opts,
         dependencies = {
-            "kyazdani42/nvim-web-devicons",
+            "nvim-tree/nvim-web-devicons",
         }
     },
     { -- show indentations guides
@@ -91,7 +91,7 @@ return {
         keys = require("config.diffview").keys,
         dependencies = {
             "nvim-lua/plenary.nvim",
-            "kyazdani42/nvim-web-devicons"
+            "nvim-tree/nvim-web-devicons"
         }
     },
     { -- show available keymaps while typing
